@@ -6,4 +6,4 @@ Small project showing how we can get started with
 
 ##Steps
 
-1. [Create a project](SLT_Step1.md)
+1. [Create a project](/spring-liquibase-testcontainers/SLT_Step1.md)
