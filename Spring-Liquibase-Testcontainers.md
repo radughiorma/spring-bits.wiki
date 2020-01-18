@@ -3,3 +3,7 @@
 Small project showing how we can get started with
 * [Liquibase](https://www.liquibase.org/)
 * [Testcontainers](https://www.testcontainers.org/)
+
+##Steps
+
+1. [Create a project](spring-liquibase-testcontainers/Step1.md)
